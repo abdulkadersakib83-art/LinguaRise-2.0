@@ -1,0 +1,6 @@
+{
+  "name": "LinguaRise",
+  "description": "A Complete English Learning & Teaching Platform from Level 0 Pre-Foundation to Level 7 Mastery & Teaching with bilingual Bengali guidance, Student & Teacher modes, four-skills practice, and custom one-page PDF certification.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

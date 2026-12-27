@@ -1,0 +1,11 @@
+{
+  "name": "LinguaRise — Complete English Learning & Teaching Platform",
+  "short_name": "LinguaRise",
+  "description": "Complete 8-level English learning and teaching platform with bilingual Bengali guidance, Student & Teacher modes, four-skills practice, and custom one-page PDF certification.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F7F8FA",
+  "theme_color": "#0F766E",
+  "orientation": "portrait-primary",
+  "icons": []
+}
