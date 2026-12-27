@@ -6,6 +6,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    base: '/LinguaRise-2.0/',
     plugins: [
       react(),
       tailwindcss(),
